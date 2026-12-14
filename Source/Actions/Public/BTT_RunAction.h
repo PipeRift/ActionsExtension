@@ -4,6 +4,8 @@
 
 #include <BehaviorTree/BTTaskNode.h>
 
+#include "Action.h"
+
 #include "BTT_RunAction.generated.h"
 
 
