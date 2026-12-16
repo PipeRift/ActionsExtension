@@ -17,7 +17,7 @@
 			"Name": "ActionsExtension",
 			"Type": "Runtime",
 			"LoadingPhase": "PreDefault",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
                 "Win64",
                 "Mac",
                 "IOS",
@@ -29,7 +29,7 @@
 			"Name": "ActionsGraph",
 			"Type": "UncookedOnly",
 			"LoadingPhase": "Default",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
                 "Win64",
                 "Mac",
                 "IOS",
@@ -41,7 +41,7 @@
 			"Name": "ActionsEditor",
 			"Type": "Editor",
 			"LoadingPhase": "PostEngineInit",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
                 "Win64",
                 "Mac",
                 "IOS",
@@ -53,7 +53,7 @@
 			"Name" : "ActionsTest",
 			"Type" : "DeveloperTool",
 			"LoadingPhase" : "PreDefault",
-			"WhitelistPlatforms": [
+			"PlatformAllowList": [
                 "Win64",
                 "Mac",
                 "IOS",
